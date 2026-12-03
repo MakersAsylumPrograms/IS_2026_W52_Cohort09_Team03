@@ -1,8 +1,15 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## YY COHORT
-## NAME OF PROJECT
+## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 03
+## Fall Guard
 
-Describe the project.
+### Problem Statement
+
+Many elderly people live alone and are at risk of falling. A fall can leave them unable to reach a phone to contact emergency services or family.
+
+### Project Description (How It Works)
+
+A wearable fall detection system that identifies sudden movements and changes in body orientation that may indicate a fall. The device uses motion sensors such as an accelerometer and gyroscope to analyse movement patterns. When a possible fall is detected, the wristband alerts the wearer through vibration and sound, allowing them to cancel a false alarm. If the alert is not cancelled, the system notifies designated emergency contacts and shares the wearer's location through GPS and a communication module.
+
 Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
@@ -25,8 +32,9 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 ## 📬 Contact/Team
 
-> _List team members and contact emails or GitHub profiles._
-[@anool](https://github.com/Anool)
-> 
->
-> ---
+* [Maker's Asylum](https://github.com/MakersAsylumIndia)
+* [Anool](https://github.com/Anool)
+* Akshat Raisurana
+* Bakshi Samayasvatantra Singh Chopra
+* Daniyal H Merchant
+* [Uday Prakash Tipnis](https://github.com/Ruin-Dominus)

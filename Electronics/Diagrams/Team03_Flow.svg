@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="860" viewBox="-110.0 -10.0 1030.0 860.0"><defs><marker id="arr" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#000"/></marker><marker id="arrs" viewBox="0 0 10 10" refX="0" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M10,0 L0,5 L10,10 z" fill="#000"/></marker></defs><rect x="-110.0" y="-10.0" width="1030.0" height="860.0" fill="#ffffff"/>
+<rect x="360.0" y="10.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="350.0" y="100.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="350.0" y="170.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="270.0" y="260.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="465.0" y="260.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="-90.0" y="170.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="50.0" y="170.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="190.0" y="170.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="520.0" y="370.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="660.0" y="400.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="210.0" y="410.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="410.0" y="560.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="760.0" y="470.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="300.0" y="660.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="560.0" y="630.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="80.0" y="650.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="600.0" y="730.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="780.0" y="740.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="-40.0" y="580.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="80.0" y="770.0" width="120.0" height="60.0" rx="0.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<path d="M415.0,70.0 L410.0,100.0 L410.0,100.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M410.0,160.0 L410.0,180.0 L410.0,170.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M395.0,232.0 L363.6,260.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M410.0,230.0 L525.0,260.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M-38.6,233.8 L-38.6,340.0" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M-40.0,340.0 L220.0,340.0" fill="none" stroke="#000000" stroke-width="1"/>
+<path d="M220.0,340.0 L220.0,410.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M110.0,230.0 L110.0,410.0 L250.0,410.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M250.0,230.0 L250.0,440.0 L210.0,440.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M330.0,320.0 L300.0,410.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M525.0,320.0 L525.0,409.9 L318.2,409.9" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M490.6,560.0 L490.6,430.0 L580.0,430.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M470.0,560.0 L470.0,460.0 L720.0,460.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M470.0,560.0 L470.0,530.0 L820.0,530.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M470.0,560.0 L470.0,470.0 L300.0,470.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)" marker-start="url(#arrs)"/>
+<path d="M270.0,470.0 L270.0,650.0 L140.0,650.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M240.0,470.0 L240.0,580.0 L20.0,580.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M300.0,470.0 L300.0,690.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M620.0,690.0 L620.0,740.0 L660.0,740.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M610.0,690.0 L610.0,740.0 L840.0,740.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M140.0,710.0 L140.0,750.0 L140.0,770.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M530.0,590.0 L530.0,630.0 L620.0,630.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<path d="M270.0,470.0 L270.0,560.0 L220.0,560.0" fill="none" stroke="#000000" stroke-width="1" marker-end="url(#arr)"/>
+<text x="420.0" y="36.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">usb-c charging</text>
+<text x="420.0" y="50.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">port</text>
+<text x="410.0" y="126.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">onboard charging</text>
+<text x="410.0" y="140.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">circuit</text>
+<text x="410.0" y="196.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">3.7v 2000mAh</text>
+<text x="410.0" y="210.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Lipo battery</text>
+<text x="330.0" y="286.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">onboard power</text>
+<text x="330.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">managment</text>
+<text x="525.0" y="286.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">max17048 battery</text>
+<text x="525.0" y="300.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">monitor</text>
+<text x="-30.0" y="196.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">6x6mm cancel</text>
+<text x="-30.0" y="210.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">button</text>
+<text x="110.0" y="203.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">MPU6050 GY-521</text>
+<text x="250.0" y="196.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">6x6mm sos push</text>
+<text x="250.0" y="210.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">button</text>
+<text x="580.0" y="396.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Active GNSS</text>
+<text x="580.0" y="410.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Antenna</text>
+<text x="720.0" y="433.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">4G Nano-Sim</text>
+<text x="270.0" y="436.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">esps32-s3</text>
+<text x="270.0" y="450.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">microcontroller</text>
+<text x="470.0" y="586.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">SIM76000-H R2</text>
+<text x="470.0" y="600.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">LTE and GNSS</text>
+<text x="820.0" y="503.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">4G LTE Antenna</text>
+<text x="360.0" y="686.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">3.3v active</text>
+<text x="360.0" y="700.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">buzzer module</text>
+<text x="620.0" y="663.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Cloud Server</text>
+<text x="140.0" y="676.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">DRV2605L motor</text>
+<text x="140.0" y="690.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">driver</text>
+<text x="660.0" y="756.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Caregiver</text>
+<text x="660.0" y="770.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Application</text>
+<text x="840.0" y="766.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Automated Calls</text>
+<text x="840.0" y="780.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">and SMS</text>
+<text x="20.0" y="606.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">SSD1306 OLED</text>
+<text x="20.0" y="620.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Display</text>
+<text x="140.0" y="796.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">1030 coin</text>
+<text x="140.0" y="810.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">vibration motor</text>
+<text x="590.0" y="586.4" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">4G</text>
+<text x="590.0" y="600.8" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">Network</text>
+<text x="140.0" y="528.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">I2C</text>
+<text x="390.0" y="508.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">UART</text>
+<text x="190.0" y="563.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">I2C</text>
+<text x="315.0" y="558.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">GPID</text>
+<text x="-10.0" y="268.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">GPID</text>
+<text x="230.0" y="268.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">GPID</text>
+<text x="120.0" y="298.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">I2C</text>
+<text x="500.0" y="348.6" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle">I2C</text>
+</svg>
