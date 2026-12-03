@@ -1,0 +1,240 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="flow" name="Flow Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFD966);fontColor=light-dark(#000000,#000000);" value="usb-c charging port" vertex="1">
+          <mxGeometry height="60" width="120" x="360" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-2" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GsoWfxWSHS-_Gu3vS2Px-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="100" />
+            </Array>
+            <mxPoint x="350" y="280" as="sourcePoint" />
+            <mxPoint x="410" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFD966);fontColor=light-dark(#000000,#000000);" value="onboard charging circuit" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-4" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="GsoWfxWSHS-_Gu3vS2Px-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="180" />
+            </Array>
+            <mxPoint x="350" y="270" as="sourcePoint" />
+            <mxPoint x="410" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFD966);fontColor=light-dark(#000000,#000000);" value="3.7v 2000mAh Lipo battery" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-6" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.375;exitY=1.033;exitDx=0;exitDy=0;exitPerimeter=0;" target="GsoWfxWSHS-_Gu3vS2Px-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="300" as="sourcePoint" />
+            <mxPoint x="360" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFD966);fontColor=light-dark(#000000,#000000);" value="onboard power managment" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FFD966);fontColor=light-dark(#000000,#000000);" value="max17048 battery monitor" vertex="1">
+          <mxGeometry height="60" width="120" x="465" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-9" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GsoWfxWSHS-_Gu3vS2Px-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="465" y="250" as="sourcePoint" />
+            <mxPoint x="515" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#99CCFF);fontColor=light-dark(#000000,#000000);" value="6x6mm cancel button" vertex="1">
+          <mxGeometry height="60" width="120" x="-90" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#99CCFF);fontColor=light-dark(#000000,#000000);" value="MPU6050 GY-521" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#99CCFF);fontColor=light-dark(#000000,#000000);" value="6x6mm sos push button" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FF695E);fontColor=light-dark(#000000,#000000);" value="Active GNSS Antenna" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-17" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-10" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.428;exitY=1.064;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="238" as="sourcePoint" />
+            <mxPoint x="-38.64" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FF695E);fontColor=light-dark(#000000,#000000);" value="4G Nano-Sim" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-40" y="340" as="sourcePoint" />
+            <mxPoint x="220" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-19" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="340" as="sourcePoint" />
+            <mxPoint x="220" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-22" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-11" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="230" as="sourcePoint" />
+            <mxPoint x="250" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-24" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-12" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="GsoWfxWSHS-_Gu3vS2Px-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="230" as="sourcePoint" />
+            <mxPoint x="300" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#9999FF);fontColor=light-dark(#000000,#000000);" value="esps32-s3 microcontroller" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-26" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="GsoWfxWSHS-_Gu3vS2Px-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="220" as="sourcePoint" />
+            <mxPoint x="300" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-27" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=0.902;entryY=-0.001;entryDx=0;entryDy=0;entryPerimeter=0;" target="GsoWfxWSHS-_Gu3vS2Px-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="220" as="sourcePoint" />
+            <mxPoint x="420" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-5" edge="1" parent="1" source="-NPeONqZ5r-Te0UlkbMl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="-NPeONqZ5r-Te0UlkbMl-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-6" edge="1" parent="1" source="-NPeONqZ5r-Te0UlkbMl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#9999FF);fontColor=light-dark(#000000,#000000);" value="SIM76000-H R2 LTE and GNSS" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-7" edge="1" parent="1" source="-NPeONqZ5r-Te0UlkbMl-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="-NPeONqZ5r-Te0UlkbMl-3">
+          <mxGeometry relative="1" x="-0.0789" as="geometry">
+            <mxPoint x="480" y="570" as="sourcePoint" />
+            <mxPoint x="730" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FF695E);fontColor=light-dark(#000000,#000000);" value="4G LTE Antenna" vertex="1">
+          <mxGeometry height="60" width="120" x="760" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-28" edge="1" parent="1" source="-NPeONqZ5r-Te0UlkbMl-4" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;curveGeometry=1;curved=1;" target="GsoWfxWSHS-_Gu3vS2Px-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="370" as="sourcePoint" />
+            <mxPoint x="420" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-29" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-25" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="370" as="sourcePoint" />
+            <mxPoint x="140" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-30" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-25" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.25;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="GsoWfxWSHS-_Gu3vS2Px-34" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.5357" as="geometry">
+            <mxPoint x="370" y="370" as="sourcePoint" />
+            <mxPoint x="90" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-31" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-25" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="GsoWfxWSHS-_Gu3vS2Px-32" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="370" as="sourcePoint" />
+            <mxPoint x="360" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#3A9C22);strokeColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#000000);" value="3.3v active buzzer module" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FF695E);fontColor=light-dark(#000000,#000000);" value="Cloud Server" vertex="1">
+          <mxGeometry height="60" width="120" x="560" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#3A9C22);strokeColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#000000);" value="DRV2605L motor driver" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FF695E);fontColor=light-dark(#000000,#000000);" value="Caregiver Application" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#FF695E);fontColor=light-dark(#000000,#000000);" value="Automated Calls and SMS" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#3A9C22);strokeColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#000000);" value="SSD1306 OLED Display" vertex="1">
+          <mxGeometry height="60" width="120" x="-40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-12" edge="1" parent="1" source="-NPeONqZ5r-Te0UlkbMl-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint x="430" y="690" as="sourcePoint" />
+            <mxPoint x="660" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-11" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-NPeONqZ5r-Te0UlkbMl-10">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint x="610" y="690" as="sourcePoint" />
+            <mxPoint x="960" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#FFFFFF,#3A9C22);strokeColor=light-dark(#000000,#FFFFFF);fontColor=light-dark(#000000,#000000);" value="1030 coin vibration motor" vertex="1">
+          <mxGeometry height="60" width="120" x="80" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-36" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-33" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="GsoWfxWSHS-_Gu3vS2Px-35" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.4178" as="geometry">
+            <Array as="points">
+              <mxPoint x="140" y="750" />
+            </Array>
+            <mxPoint x="150" y="610" as="sourcePoint" />
+            <mxPoint x="200" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="-NPeONqZ5r-Te0UlkbMl-8">
+          <mxGeometry relative="1" x="-0.0789" as="geometry">
+            <mxPoint x="530" y="590" as="sourcePoint" />
+            <mxPoint x="880" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="4G Network" vertex="1">
+          <mxGeometry height="30" width="60" x="560" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="I2C" vertex="1">
+          <mxGeometry height="30" width="60" x="110" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="UART" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="I2C" vertex="1">
+          <mxGeometry height="30" width="60" x="160" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GPID" vertex="1">
+          <mxGeometry height="30" width="60" x="285" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GPID" vertex="1">
+          <mxGeometry height="30" width="60" x="-40" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="GPID" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-17" edge="1" parent="1" source="GsoWfxWSHS-_Gu3vS2Px-25" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="GsoWfxWSHS-_Gu3vS2Px-38" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="470" as="sourcePoint" />
+            <mxPoint x="140" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-NPeONqZ5r-Te0UlkbMl-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="I2C" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="GsoWfxWSHS-_Gu3vS2Px-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="I2C" vertex="1">
+          <mxGeometry height="30" width="60" x="470" y="330" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

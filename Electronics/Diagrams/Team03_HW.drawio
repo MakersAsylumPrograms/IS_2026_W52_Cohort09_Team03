@@ -1,0 +1,196 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="hwblock" name="HW Block Diagram">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="W4g69DV4E9hZSgF7h91L-4" edge="1" parent="1" source="W4g69DV4E9hZSgF7h91L-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="W4g69DV4E9hZSgF7h91L-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=26;fontStyle=1" value="Start" vertex="1">
+          <mxGeometry height="80" width="160" x="90" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="W4g69DV4E9hZSgF7h91L-6" edge="1" parent="1" source="W4g69DV4E9hZSgF7h91L-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="W4g69DV4E9hZSgF7h91L-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="530" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="W4g69DV4E9hZSgF7h91L-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Initialize Esp-32&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="W4g69DV4E9hZSgF7h91L-8" edge="1" parent="1" source="W4g69DV4E9hZSgF7h91L-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="W4g69DV4E9hZSgF7h91L-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;Initialize MPU6050&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="W4g69DV4E9hZSgF7h91L-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&#xa;Initialize GPS and GSM &#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-6" edge="1" parent="1" source="5Lqln9_8AsKtUdnINJYy-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="W4g69DV4E9hZSgF7h91L-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ensure connectivity with application" vertex="1">
+          <mxGeometry height="60" width="120" x="850" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-2" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="210" as="sourcePoint" />
+            <mxPoint x="850" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Run hardware checks for sensors" vertex="1">
+          <mxGeometry height="60" width="120" x="850" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-4" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="910" y="240" as="sourcePoint" />
+            <mxPoint x="910" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Check Battery Level" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-7" edge="1" parent="1" source="5Lqln9_8AsKtUdnINJYy-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="840" y="340" as="sourcePoint" />
+            <mxPoint x="780" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-15" edge="1" parent="1" source="5Lqln9_8AsKtUdnINJYy-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="5Lqln9_8AsKtUdnINJYy-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="When user falls, check if button is pressed" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="340" as="sourcePoint" />
+            <mxPoint x="590" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notify if battery levels are low and needs charging" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-12" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="5Lqln9_8AsKtUdnINJYy-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="370" as="sourcePoint" />
+            <mxPoint x="720" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notify application and SOS (depending on intensity of fall) + vibrate if fall" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-16" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="340" as="sourcePoint" />
+            <mxPoint x="320" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="If button not pressed after 5 seconds" vertex="1">
+          <mxGeometry height="30" width="110" x="340" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;rotation=90;" value="If pressed" vertex="1">
+          <mxGeometry height="30" width="60" x="525" y="399" as="geometry" />
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="370" as="sourcePoint" />
+            <mxPoint x="530" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5Lqln9_8AsKtUdnINJYy-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Notify Application it was a False alarm, stop vibration and stop" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-3" edge="1" parent="1" source="5Lqln9_8AsKtUdnINJYy-14" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="430" as="sourcePoint" />
+            <mxPoint x="260" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="obtain gps" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-5" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="530" as="sourcePoint" />
+            <mxPoint x="260" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="esp 32 sends alert through sim cellular data" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-8" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="630" as="sourcePoint" />
+            <mxPoint x="260" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="server sends app notifications" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="if app doesnt work" vertex="1">
+          <mxGeometry height="30" width="90" x="320" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="if works" vertex="1">
+          <mxGeometry height="30" width="60" x="120" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="initiate automated phone call" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-14" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="545" as="sourcePoint" />
+            <mxPoint x="400" y="495" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-16" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Pwd-tp-pa5SfCQuFyIKJ-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-17" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="400" as="sourcePoint" />
+            <mxPoint x="610" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="play emergency voice message" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="call second emergency contact" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-21" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-13" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-20" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="660" as="sourcePoint" />
+            <mxPoint x="460" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="if doesnt answer" vertex="1">
+          <mxGeometry height="30" width="90" x="380" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-25" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-13" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-19" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="640" as="sourcePoint" />
+            <mxPoint x="236" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="if answers" vertex="1">
+          <mxGeometry height="30" width="100" x="190" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-27" edge="1" parent="1" source="Pwd-tp-pa5SfCQuFyIKJ-20" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Pwd-tp-pa5SfCQuFyIKJ-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="750" as="sourcePoint" />
+            <mxPoint x="440" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Pwd-tp-pa5SfCQuFyIKJ-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="play emergency contact" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="760" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
