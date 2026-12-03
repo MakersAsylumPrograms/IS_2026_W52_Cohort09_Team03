@@ -1,5 +1,5 @@
 # MAKER'S ASYLUM INNOVATION SCHOOL
-## Maker's Asylum Innovation School 2026 Week 52 Cohort 09 Team 03
+## 2026 Week 52 Cohort 09 Team 03
 ## Fall Guard
 
 ### Problem Statement
@@ -10,7 +10,6 @@ Many elderly people live alone and are at risk of falling. A fall can leave them
 
 A wearable fall detection system that identifies sudden movements and changes in body orientation that may indicate a fall. The device uses motion sensors such as an accelerometer and gyroscope to analyse movement patterns. When a possible fall is detected, the wristband alerts the wearer through vibration and sound, allowing them to cancel a false alarm. If the alert is not cancelled, the system notifies designated emergency contacts and shares the wearer's location through GPS and a communication module.
 
-Describe what are the contents of each folder - CODE, CAD, Electronics etc
 
 
 ## License
