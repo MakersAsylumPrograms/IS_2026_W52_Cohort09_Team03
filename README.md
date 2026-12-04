@@ -33,7 +33,7 @@ MIT open source [license](http://opensource.org/licenses/MIT).
 
 * [Maker's Asylum](https://github.com/MakersAsylumIndia)
 * [Anool](https://github.com/Anool)
-* Akshat Raisurana
+* [Akshat Raisurana](https://github.com/greenbeanfeet)
 * Bakshi Samayasvatantra Singh Chopra
 * Daniyal H Merchant
 * [Uday Prakash Tipnis](https://github.com/Ruin-Dominus)
