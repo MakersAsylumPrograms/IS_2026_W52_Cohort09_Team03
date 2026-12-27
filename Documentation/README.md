@@ -130,11 +130,108 @@ Key Takeaways:
 * Transferring a working circuit onto a perfboard.
 * Developing a prototype using a temporary buzzer in place of the LoRa receiver.
 
+25th December – Device Soldering and LoRa Testing
+
+The fifth day focused on soldering our device and testing its communication system. We began working towards making the prototype more permanent by soldering the electronic components together.
+
+Soldering the Device
+
+We soldered the components of our device, moving further away from the temporary breadboard setup. This was an important step in assembling the hardware and making the prototype more stable.
+
+LoRa Communication and Troubleshooting
+
+During testing, we encountered some issues with the LoRa communication, particularly with the signal passing through walls. We investigated the problem and made adjustments to rectify the issues.
+
+This helped us understand the challenges involved in wireless communication and how the surrounding environment can affect signal transmission.
+
+Key Takeaways:
+
+* Soldering electronic components to assemble the device.
+* Testing LoRa communication.
+* Understanding how physical obstacles such as walls can affect wireless signals.
+* Troubleshooting communication issues and making necessary adjustments.
+
 ⸻
 
-Overall Reflection (21st–24th December)
+26th December – Receiver Assembly and Code Optimisation
 
-The first four days at Makers’ Asylum introduced us to a wide range of skills, combining creativity, practical fabrication, electronics and programming.
-Starting with woodworking and stamp-making, we gradually moved towards digital fabrication, Physical AI and electronics prototyping. One of the most valuable parts of the experience was learning to work through technical problems independently and with the help of others.
-The fourth day, in particular, taught us the importance of patience and troubleshooting. We realised that errors in libraries, code and hardware connections are a normal part of the prototyping process.
-Apart from the technical learning, staying and working alongside participants from different backgrounds also made the experience enjoyable. Overall, these four days helped us become more familiar with the process of turning an idea into a working prototype.
+The sixth day focused on completing the receiver hardware and improving the process of uploading code to our devices.
+
+Soldering the Receiver
+
+We soldered the receiver components, continuing the hardware assembly of our SOS system. This brought us closer to having both the transmitter and receiver ready for testing.
+
+Updating the Code Using .bin Files
+
+We also updated the code using .bin files instead of repeatedly uploading the entire programme through the usual process.
+
+Using the compiled binary files significantly reduced the time required to update the devices. This made the development process more efficient, particularly as we were approaching the final stages of prototyping.
+
+Key Takeaways:
+
+* Completing the soldering of the receiver.
+* Understanding the use of compiled .bin files.
+* Improving the efficiency of code deployment.
+* Bringing the transmitter and receiver hardware closer to completion.
+
+⸻
+
+27th December – Final Testing, Laser Cutting and Prototype Preparation
+
+The seventh day was largely dedicated to testing the device, refining its functionality and preparing its physical casing for the final presentation.
+
+1. Testing and SOS Button Functionality
+
+We carried out further tests on the device and worked on refining the functionality of the SOS button on the armband.
+
+We implemented two different button actions:
+
+* Single press: Activates the alarm.
+* Long press: Cancels the alarm.
+
+This distinction was important because it allowed the same button to perform two separate functions, making the device more practical to operate.
+
+2. Laser Cutting the Prototype Casing
+
+We worked on creating the physical casing for our prototype using laser cutting.
+
+We first laser-cut a cardboard version to test the design and dimensions. After checking the initial version, we moved on to cutting the acrylic casing.
+
+Before laser cutting the acrylic, we peeled off its protective covering as part of the preparation process.
+
+3. Further Testing and Filming
+
+After assembling the different parts, we conducted additional tests to check the functioning of the device. We also filmed the prototype and its working process in preparation for the presentation.
+
+4. Last-Minute Challenge
+
+Towards the end of the day, we encountered an issue when the SOS button fell into the casing. This was an unexpected setback just before our presentation, which is scheduled for the following day.
+
+Despite this, we had completed the main stages of assembling, programming and testing the prototype.
+
+Key Takeaways:
+
+* Implementing single-press and long-press functionality for the SOS button.
+* Understanding how to assign multiple functions to one input.
+* Creating cardboard prototypes before moving to acrylic fabrication.
+* Using laser cutting to manufacture a customised casing.
+* Conducting final tests and documenting the prototype through filming.
+* Learning to deal with unexpected hardware issues close to a deadline.
+
+⸻
+
+Overall Reflection (21st–27th December)
+
+The first seven days at Makers’ Asylum in Goa have been an enriching experience, introducing us to a wide range of skills across woodworking, digital fabrication, electronics and programming. What began with getting familiar with the workspace and meeting new people gradually developed into a hands-on process of designing, building and testing a functional SOS device.
+
+We started by exploring woodworking and creating our own stamps, while also learning about soldering, GitHub, 3D printing and laser cutting. These initial activities helped us understand the different tools and technologies available at the lab. We were also introduced to Physical AI through the Wio Terminal and Grove Beginner Kit, which gave us an opportunity to experiment with the interaction between hardware and software.
+
+As we progressed towards our main project, we learnt how to work with a Bill of Materials, organise electronic components through knolling, create circuit diagrams and assemble circuits on breadboards. We then moved on to programming the XIAO ESP32-S3, installing the necessary libraries and transferring our working circuit onto a perfboard.
+
+One of the most challenging yet valuable aspects was troubleshooting. We encountered issues with library compatibility, particularly with RadioLib version 8, as well as problems with LoRa communication through walls. Resolving these required patience, repeated testing and modifications to both our code and hardware. We also learnt to improve our workflow by using compiled .bin files for faster code updates.
+
+During the final stages, we focused on making the device functional and presentable. We implemented single-press and long-press functions for the SOS button, allowing it to activate and cancel an alarm respectively. We also used laser cutting to create cardboard and acrylic versions of our casing before conducting further tests and filming the prototype.
+
+Beyond the technical skills, the experience also involved collaborating with people from different backgrounds, sharing ideas and learning through trial and error. Working in a group showed us the importance of communication, dividing tasks and helping each other overcome problems.
+
+Overall, Makers’ Asylum helped us understand that developing a working product involves much more than simply having an idea. It requires research, planning, designing, fabrication, programming, testing and continuous improvement. Most importantly, we learnt that mistakes and unexpected problems are an essential part of the prototyping process, and that persistence and adaptability are necessary to turn an idea into a functional product.
